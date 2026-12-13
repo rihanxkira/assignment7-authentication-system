@@ -15,4 +15,6 @@ The app validates a JWT-shaped demo token on startup, including its simulated si
 
 ## GitHub Pages
 
-The workflow in `.github/workflows/deploy.yml` builds and deploys the app to GitHub Pages whenever changes are pushed to `main`. It uses the repository name as the Vite base path and publishes a `404.html` fallback so protected routes continue to load on refresh. Enable **Settings → Pages → Build and deployment → GitHub Actions** in the repository to publish the site.
+The [public repository](https://github.com/rihanxkira/assignment7-authentication-system) is deployed at [TaskFlow Assignment 7](https://rihanxkira.github.io/assignment7-authentication-system/).
+
+The workflow in `.github/workflows/deploy.yml` builds and deploys the app to GitHub Pages whenever changes are pushed to `main`. It uses the repository name as the Vite base path and publishes a `404.html` fallback so protected routes continue to load on refresh.
